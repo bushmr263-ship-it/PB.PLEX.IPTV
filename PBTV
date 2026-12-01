@@ -419,6 +419,12 @@ https://techandeat.online/sliv/stream.m3u8?id=1000009258
 #EXTINF:-1 tvg-id="019de785-3bd7-7f2e-bd91-7b0fca28970f" tvg-name="LAFF TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_4d77b602c1d8bbdb885ddc7e186d440e_playmist_laff_tv_400x400.jpg" group-title="English",LAFF TV
 https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 
+#EXTINF:-1 tvg-id="SL1.ir@SD" tvg-logo="https://i.imgur.com/n9cuM2W.jpg" group-title="AC🍁",SL 1
+https://slonehls.wns.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-id="SL2.ir@SD" tvg-logo="https://i.imgur.com/BVuUx5R.jpg" group-title="AC🍁",SL 2
+https://sltwohls.wns.live/hls/stream.m3u8
+
 
 #EXTINF:-1 tvg-id="" tvg-name="MNX HD" group-title="Movies",MNX HD
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -518,6 +524,9 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/in
 
 #EXTINF:-1 tvg-id="ch_160" tvg-name="Only Music" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/only-music.webp" group-title="Music",Only Music
 https://mumbai-edge.smartplaytv.in/OnlyMusic/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSisiK50nT9KXOAVZcRYy4aTrv4cVP9btrY4_s2KvXzXaSzGeUEmvgE3Gj4&s=10" group-title="AC🍁",Joo Music
+https://livecdn.live247stream.com/joomusic/tv/playlist.m3u8
 
 #------------------------------------------------------------------------------
 # CATEGORY: DOCUMENTARY
