@@ -531,16 +531,26 @@ https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/discoverpakistan.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/43NXkFx5/20240823_023458.png" group-title="Documentary",Animal Planet HD
-https://app.uckingcrazy1.workers.dev/api/play/Animal%20Planet%20HD.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/animal_planet_hd.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.toffeelive.com/images/program/359/logo/240x240/mobile_logo_835681001673175607.png" group-title="Documentary", Animal Planet
-https://app.uckingcrazy1.workers.dev/api/play/Animal%20Planet.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/animal_plnet_sd.m3u8
 
 #EXTINF:-1 tvg-logo="https://imglink.cc/cdn/mv5xd7yy0d.png" group-title="Documentary",Discovery
-https://app.uckingcrazy1.workers.dev/api/play/Discovery%20Bangla.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/discovery_sd.m3u8
+
+#EXTINF:-1 tvg-id="turbo_india" tvg-name="Turbo India" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_9be8394a0123e0ce6f996a2727034a30_goplay_discovery_turbo.png",Turbo India
+https://drk6xq0vhn.gpcdn.net/hls/discovery_turbo.m3u8
+
+#EXTINF:-1 tvg-id="tlc_hd" tvg-name="TLC HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_538220b15d27632ae165c68563f01227_goplay_tlc_hd.png",TLC HD
+https://drk6xq0vhn.gpcdn.net/hls/tlc_hd.m3u8
+
+#EXTINF:-1 tvg-id="id_hd" tvg-name="ID HD" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/12/mnemonics_0f16c91e4b91278d1ff0324ee86e58a2_goplay_discovery_india_id_hd.png",ID HD
+https://drk6xq0vhn.gpcdn.net/hls/id_hd.m3u8
+
 
 #EXTINF:-1 tvg-id="019de785-3bb3-70ca-b613-205c5c22da6b" tvg-name="Discovery Science" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_b4a182b0d66620e67de189fa25763c3e_playmist_discovery_science400x400.jpg" group-title="Documentary",Discovery Science
-https://drk6xq0vhn.gpcdn.net/live/discovery_science_abr/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8
 
 #EXTINF:-1 tvg-id="019de785-3bac-72a7-b7ff-9d20d69bb27d" tvg-name="Nat Geo TV" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_25b786047244481532eb505dfba85580_playmist_nat_geo_tv_400x400.jpg" group-title="Documentary",Nat Geo TV
 https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
