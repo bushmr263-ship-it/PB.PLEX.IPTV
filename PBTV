@@ -461,15 +461,14 @@ http://27.124.71.27/Movies_Now/index.m3u8
 http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 tvg-id="HBO2.pl@SD" tvg-name="HBO 2 (Poland) (1080p)" tvg-logo="https://i.imgur.com/2e3muOJ.png" group-title="Movie (fast)",HBO 2 (Poland) (1080p) 
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
-#EXTINF:-1 tvg-id="HBO2.cz@SD" tvg-name="HBO 2 (Czech Republic)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226" group-title="Movie (fast)",HBO 2 (Czech Republic) 
+#EXTINF:-1 tvg-id="HBO2.cz@SD" tvg-name="HBO Czech Republic" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226" group-title="Movie (fast)",HBO 2 (Czech Republic) 
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="HBO2.cz@SD" tvg-name="HBO 2 (Czech Republic)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226" group-title="Movie (fast)",HBO 2 (Czech Republic) 
+#EXTINF:-1 tvg-id="HBO2.cz@SD" tvg-name="HBO 2 Czech Republic" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226" group-title="Movie (fast)",HBO 2 (Czech Republic) 
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-id="HBO3.cz@SD" tvg-name="HBO 3 (Czech Republic)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202" group-title="Movie (fast)",HBO 3 (Czech Republic) 
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
-#EXTINF:-1 tvg-id="Cinemax.us@West" tvg-name="Cinemax (United States) West (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Movie (fast)",Cinemax (United States) West (720p) 
-http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u
+
 
 #EXTINF:-1 tvg-id="Cinemax2.cz@Czechia" tvg-name="Cinemax 2 " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" group-title="Movie (fast)",Cinemax 2 
 http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
@@ -722,11 +721,9 @@ https://live2.jorvakstreamcache.com/live/channel15.m3u8
 #EXTINF:-1 tvg-id="01a11291-2c1a-72fb-bf2d-bf03de6e974d" tvg-name="Realmadrid" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-10-06/images_6b43965cf8ff9e05973fde793d1ba4d2_playmist_sportv_logo_png_seeklogo_424355.png" group-title="Sports",Realmadrid
 https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/bitrate_3.m3u8
 
-#EXTINF:-1 group-title="Sports",Setanta Sports 1 Eurasia
-https://robiproxi.bushmr263.workers.dev/?url=http://stream.mcquack.net/234/index.m3u8
 
-#EXTINF:-1 group-title="Sports",Setanta Sports 2 Eurasia
-https://robiproxi.bushmr263.workers.dev/?url=http://stream.mcquack.net/235/index.m3u8
+#EXTINF:-1 group-title="Sports" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg",FS Sports
+https://tvsen7.aynaott.com/foxsports2/index.m3u8
 
 #EXTINF:-1 tvg-id="019de785-39ff-7db1-94c6-e17acf6a6da4" tvg-name="Oman Sports TV HD" tvg-logo="https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-04-09/images_db7e2ba86e75cc789ccffacd59521127_playmist_oman_sports_tv_hd400x400.jpg" group-title="Sports",Oman Sports TV HD
 https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
