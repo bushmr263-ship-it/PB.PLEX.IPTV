@@ -831,10 +831,10 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HntSg3xw/20240823_024624.png" group-title="Sports",Willow Cricbuzz
-https://playztv-apps.pages.dev/willow-tv/index.m3u8 
+https://playztv-apps.pages.dev/willow-tv/index.m3u8  https://tvsen5.aynaott.com/willowhd/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CKpVWbmd/WILLOW-SPORTS.png" group-title="Sports",Willow Cricbuzz 2
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8  http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/3918.m3u8
+https://tvsen3.aynaott.com/Sports1/mono.m3u8  http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8  http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/3918.m3u8
 
 #EXTINF:-1 tvg-id="SkySportsCricket" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/9-by-xfireflix.png" group-title="Sports",SKY SPORTS CRICKET
 #EXTVLCOPT:http-user-agent=Mozilla
