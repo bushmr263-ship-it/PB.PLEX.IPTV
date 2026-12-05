@@ -372,11 +372,13 @@ https://drk6xq0vhn.gpcdn.net/hls/hum_tv.m3u8
 #EXTINF:-1 tvg-id="hum_sitarey" tvg-name="Hum Sitarey" tvg-logo="https://6rgfinyqha.gpcdn.net/uploads/images/2026/11/09/images_3e4d2bdc0a208332c7748f5376d1413d_goplay_hum_sitaray_logo.png",Hum Sitarey
 https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
 
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6pCXvxyz/20240823_022553.png" group-title="Hindi",Star Gold HD
-http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/1293.m3u8
+https://livetv.shamon-cable.net/proxy/proxy.php?id=71c1612e33197b4d9e2da843926d919910eb
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6pCXvxyz/20240823_022553.png" group-title="Hindi",Star Gold select
-http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/1294.m3u8
+https://livetv.shamon-cable.net/proxy/proxy.php?id=1a7e68118947f7357871427552fd668b7cee
+
 
 #EXTINF:-1 tvg-id="" tvg-name="IN | FD STAR GOLD THRILLS" tvg-logo="" group-title="IN || MOVIES  (FHD)",IN | FD STAR GOLD THRILLS
 http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/1275.m3u8
@@ -456,6 +458,13 @@ https://sltwohls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-name="Movies Now HD (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png" group-title="Movie (fast)",Movies Now HD (576p) 
 http://27.124.71.27/Movies_Now/index.m3u8  
+
+#EXTINF:-1 tvg-id="" tvg-name="Star Movies" tvg-logo="https://i.postimg.cc/yNvkbdL4/1000114150.png" group-title="English",Star Movies HD
+	https://livetv.shamon-cable.net/proxy/proxy.php?id=d26012c2623da356a2a3e2ea3d133bbce542
+
+#EXTINF:-1 tvg-id="" tvg-name="Star Movies HD" tvg-logo="https://i.postimg.cc/yNvkbdL4/1000114150.png" group-title="English",Star Movies Select
+https://livetv.shamon-cable.net/proxy/proxy.php?id=60ceb38006b0be58394ca2fd39ffca28053b
+
 
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Movie (fast)",HBO 2 Latin America HD (1080p) 
 http://45.171.64.30:6060/play/a00i/index.m3u8
