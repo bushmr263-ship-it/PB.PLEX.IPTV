@@ -697,11 +697,11 @@ https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd|drmScheme=clearkey&drmLicense=335dad778109954503dcbb21dc92015f:24bfd75d436cbf73168a2a2dccd40281
 
 
-#EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/FzGdttZ1/20250120_193818.png",Bein Sports 2
-http://27.124.71.27/beIN_Sports_2/tracks-v1a1/mono.m3u8 
+#EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/FzGdttZ1/20250120_193818.png",Bein Sports 2  
+http://27.124.71.27/beIN_Sports_2/tracks-v1a1/mono.m3u8    http://premiumgold.club:8080/Aslanfenerli/JB8CZXWA/503271
 
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/B6TPgPPT/20250120_193903.png",Bein Sports 3
-http://27.124.71.27/beIN_Sports_3/tracks-v1a1/mono.m3u8 
+http://27.124.71.27/beIN_Sports_3/tracks-v1a1/mono.m3u8    http://premiumgold.club:8080/Aslanfenerli/JB8CZXWA/342494   
 
 #EXTINF:-1 tvg-id="33" tvg-name="BEIN SPORTS ARABIC HD" tvg-logo="https://i.postimg.cc/QCqQN1TJ/BEIN-SPORTS-ARABIC.png" group-title="Sports",BEIN SPORTS ARABIC HD
 http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/33.m3u8
@@ -860,11 +860,10 @@ https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8   https://drk6xq0
 #EXTINF:-1 tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/10-by-xfireflix.png",TEN SPORTS
 https://live.msnetworks.net/ten-sports/master.m3u8  https://live.incableinternet.com/ten-sports/master.m3u8
 
-#EXTINF:-1 tvg-name="beIN SPORTS 2" group-title="Sports",beIN SPORTS 2
-http://premiumgold.club:8080/Aslanfenerli/JB8CZXWA/342494
 
-#EXTINF:-1 tvg-name="beIN SPORTS 2" group-title="Sports",beIN SPORTS 
-http://premiumgold.club:8080/Aslanfenerli/JB8CZXWA/503271
+
+
+
 
 
 
