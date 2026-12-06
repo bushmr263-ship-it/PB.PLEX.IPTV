@@ -400,15 +400,6 @@ https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/
 #EXTINF:-1 group-title="English",HGTV Movie
 https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="Star Movies" tvg-logo="https://i.postimg.cc/yNvkbdL4/1000114150.png" group-title="English",Star Movies HD
-http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/1295.m3u8  http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/54.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="Star Movies HD" tvg-logo="https://i.postimg.cc/yNvkbdL4/1000114150.png" group-title="English",Star Movies Select
-http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/1351.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="IN | D2H MN+ FHD" tvg-logo="" group-title="IN || MOVIES  (FHD)",IN | D2H MN+ FHD
-http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/1289.m3u8
-
 
 #EXTINF:-1 tvg-logo="" group-title="English",AXN MOVIES
 https://robiproxi.bushmr263.workers.dev/?url=https://ipbase-proxy.torongoplus.workers.dev/proxy/direct?url=https://xtream.iptv-channels.workers.dev/iptv/XHP4F64V8MXFXTKTQ5VSM88K/7007/index.m3u8
@@ -458,12 +449,6 @@ https://sltwohls.wns.live/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-name="Movies Now HD (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png" group-title="Movie (fast)",Movies Now HD (576p) 
 http://27.124.71.27/Movies_Now/index.m3u8  
-
-#EXTINF:-1 tvg-id="" tvg-name="Star Movies" tvg-logo="https://i.postimg.cc/yNvkbdL4/1000114150.png" group-title="English",Star Movies HD
-	https://livetv.shamon-cable.net/proxy/proxy.php?id=d26012c2623da356a2a3e2ea3d133bbce542
-
-#EXTINF:-1 tvg-id="" tvg-name="Star Movies HD" tvg-logo="https://i.postimg.cc/yNvkbdL4/1000114150.png" group-title="English",Star Movies Select
-https://livetv.shamon-cable.net/proxy/proxy.php?id=60ceb38006b0be58394ca2fd39ffca28053b
 
 
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Movie (fast)",HBO 2 Latin America HD (1080p) 
