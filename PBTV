@@ -165,7 +165,7 @@ http://103.175.73.12:8080/live/3006/3006_0.m3u8
 http://103.175.73.12:8080/live/660/660_0.m3u8 https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3w6F5VZ5/20240822-231514.png" group-title="Indian Bangla",Colors Bangla HD
- https://s3.itcnbd.live/server-12/stream/MTI.m3u8   https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8 
+http://live.balajibroadband.com:3500/live/1369.m3u8  https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8 
  
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DfJPtVHT/Color-Bangla-Cinema.jpg" group-title="Indian Bangla",Colors Bangla Cinema
 https://s3.itcnbd.live/server-12/stream/NDc.m3u8  http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/60.m3u8
@@ -242,6 +242,9 @@ https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VN1c9Ztw/20240823_022636.png" group-title="Hindi",Zee Cinema HD
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="Colors Kannada Cinema" tvg-logo="http://live.balajibroadband.com/jtvimage/ColorsKannadaCinema.png" group-title="Kannada Movies",Colors Kannada Cinema
+http://live.balajibroadband.com:3500/live/1632.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VN1c9Ztw/20240823_022636.png" group-title="Hindi",Zee Cinema
 https://livetv.shamon-cable.net/proxy/proxy.php?id=664eb57ca5bc5e45f488d67701c652206d62
@@ -374,7 +377,7 @@ https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6pCXvxyz/20240823_022553.png" group-title="Hindi",Star Gold HD
-https://livetv.shamon-cable.net/proxy/proxy.php?id=71c1612e33197b4d9e2da843926d919910eb
+http://live.balajibroadband.com:3500/live/156.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/6pCXvxyz/20240823_022553.png" group-title="Hindi",Star Gold select
 https://livetv.shamon-cable.net/proxy/proxy.php?id=1a7e68118947f7357871427552fd668b7cee
@@ -817,8 +820,7 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/8.m3u8  https://s3.i
 
 
 #EXTINF:-1 tvg-name="Sony Ten 1" tvg-logo="https://i.postimg.cc/cH2Cc7zX/20250529-122631.png" group-title="Sports",Sony Ten 1
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009276
+http://live.balajibroadband.com:3500/live/162.m3u8
 
 #EXTINF:-1 tvg-name="Sony Ten 2" tvg-logo="https://i.postimg.cc/x12k7R1Z/20250529-122855.png" group-title="Sports",Sony Ten 2
 #EXTVLCOPT:http-referrer=https://techandeat.online
@@ -831,8 +833,7 @@ https://techandeat.online/sliv/stream.m3u8?id=1000009278
 #EXTINF:-1 group-title="Sports" tvg-logo="https://i.postimg.cc/wjqC7RYx/20240823_024150.png",Sony Ten 4
 
 #EXTINF:-1 tvg-name="Sony Ten 5" tvg-logo="https://i.postimg.cc/kMLRN93q/20250529-123147.png" group-title="Sports",Sony Ten 5
-#EXTVLCOPT:http-referrer=https://techandeat.online
-https://techandeat.online/sliv/stream.m3u8?id=1000009275
+http://live.balajibroadband.com:3500/live/155.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/20-by-xfireflix.png" group-title="Sports",PTV Sports
