@@ -458,7 +458,7 @@ http://27.124.71.27/Movies_Now/index.m3u8
 http://live.balajibroadband.com:3500/live/877.m3u8
 
 #EXTINF:-1 tvg-id="1104" tvg-name="Star Movies HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies HD
-http://live.balajibroadband.com:3500/live/1104.m3u8
+http://live.balajibroadband.com:3500/live/1104.m3u8   http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/33618.m3u8
 
 #EXTINF:-1 tvg-id="1110" tvg-name="Star Movies Select HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_Select_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies Select HD
 http://live.balajibroadband.com:3500/live/1110.m3u8
