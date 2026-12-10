@@ -4,7 +4,7 @@
 #------------------------------------------------------------------------------
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/6/6e/T_Sports_HD_logo_2021.png" group-title="Bangla",T Sports
-https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8  http://103.209.196.22:84/feed1001/index.m3u8   https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8   
+http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygq_rYe-CzMj8UCLCH_aTGOE/ts  http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygtuQb9gfzZYK5NGbyKiZY5I/ts   https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8  http://103.209.196.22:84/feed1001/index.m3u8   https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8   
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778082545894.png" group-title="Bangla",BTV National
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8   
@@ -64,7 +64,7 @@ https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8       https://tvsen5.aynaott.com
 https://tvsen6.aynaott.com/y4mEVZNAbxfgjfj/index.m3u8  https://tvsen5.aynaott.com/SyQuXz8sC3TB/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/-Xz3PJwBcqxnFHJBDAlE/posters/fecea361-8b60-4aeb-a530-6e27eee8178a.png" group-title="Bangla",Mohona TV
-https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8
+https://tvsen6.aynaott.com/tnuxfnunffynyunudn/index.m3u8  http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygl50cSCBU48vWquYEQG5Mps/ts
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/0/08/Boishakhi_TV_HD_logo_2022.png" group-title="Bangla",Boishakhi TV
 https://tvsen6.aynaott.com/cvnhkyoetRtWZM57/index.m3u8  https://playztv-apps.pages.dev/boishakhi-tv/index.m3u8
@@ -88,7 +88,7 @@ https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0QRKCsfQ/20240823_020937.png" group-title="Bangla",Duronto TV
-https://rangdhonulive.samiulislamabhi.workers.dev/duRANTo/tracks-v1a1/mono.ts.m3u8
+http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygkV_q90MjoSjKWvH9dAcvuA/ts
 
 #EXTINF:-1 tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg" group-title="Bangla",SRK TV
 https://srktv.net/srktvhls/cdnlive_srktv.m3u8
