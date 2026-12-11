@@ -791,10 +791,6 @@ http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31957/index.m3u8
 #EXTINF:-1 group-title="Sports",W-Sport
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31959/index.m3u8
 
-#EXTINF:-1 group-title="Sports",SKY SPORTS CRICKET
-#EXTVLCOPT:http-user-agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https
-
 #EXTINF:-1 group-title="Sports",Premier sports 1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
 
@@ -813,16 +809,6 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/26.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DzDHjCJm/20240823_024249.png" group-title="Sports",Star Sports hindi
 http://103.175.73.12:8080/live/151/151_0.m3u8
-
-#EXTINF:-1 xui-id="2919" tvg-id="StarSportsSelect1.in" tvg-name="IN: -HINDI- STAR SPORTS 1 HD" tvg-logo="https://i.postimg.cc/9fy7tx54/Star-sports-1-Hindi.png" group-title="Sports | Asian",IN: -HINDI- STAR SPORTS 1 HD
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygtzKhifQdD83xwlIIM7izyE/ts  http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygjy87iuW15oKSkfELthdl7w/ts
-
-
-#EXTINF:-1 xui-id="403" tvg-id="StarSportsSelect1.in" tvg-name="IN: STAR SPORTS SELECT 1 HD" tvg-logo="https://i.postimg.cc/cJLQhPwV/Star-Sports-Select-1.jpg" group-title="Sports | Asian",IN: STAR SPORTS SELECT 1 HD
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygpAwoz82mcfxZ9P1DeROLsQ/ts  
-
-#EXTINF:-1 xui-id="400" tvg-id="StarSports3.in" tvg-name="IN: STAR SPORTS 3" tvg-logo="https://i.postimg.cc/7LS2MB8J/Star-Sports-3.jpg" group-title="Sports | Asian",IN: STAR SPORTS 3
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygt5XXVlvWpy7Yyr5rYCkhU0/ts
 
 
 #EXTINF:-1 tvg-name="Sony Ten 1" tvg-logo="https://i.postimg.cc/cH2Cc7zX/20250529-122631.png" group-title="Sports",Sony Ten 1
@@ -850,14 +836,13 @@ https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/fmz6L0mlFDCRRudZ01RUk_DOLF6ITxEyRYysb2DRDp-mhle4cnsyi5QGF00tSNjPR_B2" group-title="Sports",Willow Sports TV
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VvdTSNKN/CRICBUZZ.webp" group-title="Sports",CRICBUZZ
-http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/22.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HntSg3xw/20240823_024624.png" group-title="Sports",Willow Cricbuzz
 https://playztv-apps.pages.dev/willow-tv/index.m3u8  https://tvsen5.aynaott.com/willowhd/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CKpVWbmd/WILLOW-SPORTS.png" group-title="Sports",Willow Cricbuzz 2
 https://tvsen3.aynaott.com/Sports1/mono.m3u8  http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/24.m3u8  http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/3918.m3u8
+
 
 #EXTINF:-1 tvg-id="SkySportsCricket" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/9-by-xfireflix.png" group-title="Sports",SKY SPORTS CRICKET
 #EXTVLCOPT:http-user-agent=Mozilla
@@ -868,30 +853,6 @@ https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8   https://drk6xq0
 
 #EXTINF:-1 tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/10-by-xfireflix.png",TEN SPORTS
 http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygrP33B93K_XX0zOcw-867mI/ts   https://live.msnetworks.net/ten-sports/master.m3u8  https://live.incableinternet.com/ten-sports/master.m3u8
-
-#EXTINF:-1 xui-id="933" tvg-id="" tvg-name="PK: GEO SUPER" tvg-logo="https://yt3.googleusercontent.com/PS74GxZJ690vehqUWjF3S6xC0p9hbaCbMxPgrQvUGzSEKk0Pkjawjn5gUdsWHXwld7BUxyiw=s900-c-k-c0x00ffffff-no-rj" group-title="Sports | Asian",PK: GEO SUPER
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygqr6V2tNFUguIQHIOhaxK9Y/ts
-
-#EXTINF:-1 xui-id="145424" tvg-id="" tvg-name="#1 SPORTS | LIVE ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Cricket | Live Event Only",#1 SPORTS | LIVE ONLY
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygpM97itrlEoKgjf8zmUfKq0/ts
-#EXTINF:-1 xui-id="145425" tvg-id="" tvg-name="#2 SPORTS | LIVE ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Cricket | Live Event Only",#2 SPORTS | LIVE ONLY
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygoa-Dba3endpNtPT2XyOGuE/ts
-#EXTINF:-1 xui-id="175141" tvg-id="" tvg-name="#3 SPORTS | LIVE ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Cricket | Live Event Only",#3 SPORTS | LIVE ONLY
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygkruxAK4k9-8B5mg_2Kug7g/ts
-#EXTINF:-1 xui-id="175142" tvg-id="" tvg-name="#4 SPORTS | LIVE ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Cricket | Live Event Only",#4 SPORTS | LIVE ONLY
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygvbEh-LvcOWQgjNGO3SpYVg/ts
-#EXTINF:-1 xui-id="175143" tvg-id="" tvg-name="#5 SPORTS | LIVE ONLY" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkK4sbozQ_-PfZVR0j6g3Ip8kBIrCUG5MqQw&s" group-title="Cricket | Live Event Only",#5 SPORTS | LIVE ONLY
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygljNW3th4bskgIIZb4QXjJM/ts
-#EXTINF:-1 xui-id="175082" tvg-id="" tvg-name="#1 FOOTBALL | LIVE ONLY" tvg-logo="https://play-lh.googleusercontent.com/P1wKLm09VA5cLjFyBfMCTQvMxGK06VX014Csbeso5TBNh3mMlyWLgWFR5wLOHCdJAek" group-title="Football | Live Event Only",#1 FOOTBALL | LIVE ONLY
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygpEwXHaIlM0E1Q0EehzKTMg/ts
-#EXTINF:-1 xui-id="175139" tvg-id="" tvg-name="#4 FOOTBALL | LIVE ONLY" tvg-logo="https://play-lh.googleusercontent.com/P1wKLm09VA5cLjFyBfMCTQvMxGK06VX014Csbeso5TBNh3mMlyWLgWFR5wLOHCdJAek" group-title="Football | Live Event Only",#4 FOOTBALL | LIVE ONLY
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygo0ZVE7-hM3AdPVy06YqjXs/ts
-#EXTINF:-1 xui-id="185212" tvg-id="" tvg-name="Tapmad [LIVE 1]" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMeAAJJK51JEdlIApnozyh5UPtuPNvvAaNtMuFMPD4aQ&s=10" group-title="Cricket | Live Event Only",Tapmad [LIVE 1]
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygl1SpjiAiT1sVd4FzJM1po0/ts
-
-
-
-
 
 
 
