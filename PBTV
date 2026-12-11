@@ -88,7 +88,7 @@ https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8 https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/0QRKCsfQ/20240823_020937.png" group-title="Bangla",Duronto TV
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygkV_q90MjoSjKWvH9dAcvuA/ts
+http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox  http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygkV_q90MjoSjKWvH9dAcvuA/ts
 
 #EXTINF:-1 tvg-logo="https://asset.bioscopelive.com/uploads/images/2025/08/11/thumbnails_58ebcef1efcc65837557de15952d2643_goplay_srk_tv_landscape.jpg" group-title="Bangla",SRK TV
 https://srktv.net/srktvhls/cdnlive_srktv.m3u8
@@ -246,16 +246,13 @@ http://live.balajibroadband.com:3500/live/1632.m3u8
 https://livetv.shamon-cable.net/proxy/proxy.php?id=664eb57ca5bc5e45f488d67701c652206d62
 
 #EXTINF:-1 xui-id="495" tvg-id="STARGLD" tvg-name="STAR GOLD HD" tvg-logo="https://i.postimg.cc/P5gDwgcv/Star-Gold.jpg" group-title="IND | Movies",STAR GOLD HD
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygpJm4iBX1R6o1oNlDvORKN4/ts
+http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
 
-#EXTINF:-1 xui-id="633" tvg-id="StarGold2HD.in" tvg-name="STAR GOLD 2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="IND | Movies",STAR GOLD 2
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygm-lCRMmtSet0gMkRy7O9q0/ts
 
-#EXTINF:-1 xui-id="2172" tvg-id="" tvg-name="STAR GOLD ROMANCE" tvg-logo="https://i.postimg.cc/0yTSwT36/Star-Gold-Romance.png" group-title="IND | Movies",STAR GOLD ROMANCE
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygsJyflBQQyp9kD68e2xLyJk/ts
+#EXTINF:-1 xui-id="633" tvg-id="StarGold2HD.in" tvg-name="STAR GOLD 2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="IND | Movies",STAR GOLD select
+http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
 
-#EXTINF:-1 xui-id="498" tvg-id="StarGoldThrills.in" tvg-name="STAR GOLD THRILLS" tvg-logo="https://i.postimg.cc/MpCBQC4j/STAR-GOLD-THRILLS.png" group-title="IND | Movies",STAR GOLD THRILLS
-http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygucxSRiIbHgR0Lw086vlfwA/ts
+
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://go4.pw/ASIA/INDIA/FLIX.png" group-title="Hindi",Bollyflix
 https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/ece6e311-8eb0-4fdf-8378-d337cba07ec2/0.m3u8
