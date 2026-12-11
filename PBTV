@@ -397,18 +397,6 @@ https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
 #EXTINF:-1 group-title="English",AMC Thriller
 https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
 
-#EXTINF:-1 group-title="English",HGTV Movie
-https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="" group-title="English",AXN MOVIES
-https://robiproxi.bushmr263.workers.dev/?url=https://ipbase-proxy.torongoplus.workers.dev/proxy/direct?url=https://xtream.iptv-channels.workers.dev/iptv/XHP4F64V8MXFXTKTQ5VSM88K/7007/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/HBO_Movies_2025.svg" group-title="English",HBO Movies
-https://tvsen7.aynaott.com/hbo/index.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/HBO_Movies_2025.svg" group-title="English",HBO Movies 2
-https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
 
 #EXTINF:-1 tvg-name="SET hindi" group-title="English",SONY ACTION MOVIES
 https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
@@ -447,11 +435,21 @@ https://slonehls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="SL2.ir@SD" tvg-logo="https://i.imgur.com/BVuUx5R.jpg" group-title="AC🍁",SL 2
 https://sltwohls.wns.live/hls/stream.m3u8
 
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/HBO_Movies_2025.svg" group-title="English",HBO Movies
+https://tvsen7.aynaott.com/hbo/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7c/HBO_Movies_2025.svg" group-title="English",HBO Movies 2
+https://tvsen3.aynaott.com/u3NjUrny/index.m3u8
+
 #EXTINF:-1 tvg-id="MoviesNow.in@HD" tvg-name="Movies Now HD (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png" group-title="Movie (fast)",Movies Now HD (576p) 
 http://27.124.71.27/Movies_Now/index.m3u8  
 
-#EXTINF:-1 tvg-id="877" tvg-name="MNX HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Movies_Now2_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", MNX HD
-http://live.balajibroadband.com:3500/live/877.m3u8
+#EXTINF:-1 tvg-id="ch_148" tvg-name="MN+" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/mn.webp" group-title="English",MN+
+https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd?drmScheme=clearkey&drmLicense=40f019b86241d23ef075633fd7f1e927%3A058dec845bd340178a388edd104a015e
+
+#EXTINF:-1 tvg-id="ch_144" tvg-name="MNX" tvg-logo="https://pub-dbd59bcc344f405ab5a1f9697b81831f.r2.dev/mnx.webp" group-title="English Movies",MNX HD
+https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd?drmScheme=clearkey&drmLicense=40f019b86241d23ef075633fd7f1e927%3A058dec845bd340178a388edd104a015e 
 
 #EXTINF:-1 tvg-id="1104" tvg-name="Star Movies HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies HD
 http://live.balajibroadband.com:3500/live/1104.m3u8   http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/33618.m3u8
@@ -459,21 +457,20 @@ http://live.balajibroadband.com:3500/live/1104.m3u8   http://bigdonkeyfanz.com:8
 #EXTINF:-1 tvg-id="1110" tvg-name="Star Movies Select HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_Select_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies Select HD
 http://live.balajibroadband.com:3500/live/1110.m3u8
 
-#EXTINF:-1 tvg-id="762" tvg-name="Sony Pix HD" tvg-logo="http://live.balajibroadband.com/jtvimage/SonyPIX.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Sony Pix HD
-http://live.balajibroadband.com:3500/live/762.m3u8
-
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Movie (fast)",HBO 2 Latin America HD (1080p) 
 http://45.171.64.30:6060/play/a00i/index.m3u8
+
 #EXTINF:-1 tvg-id="HBO2.pl@SD" tvg-name="HBO 2 (Poland) (1080p)" tvg-logo="https://i.imgur.com/2e3muOJ.png" group-title="Movie (fast)",HBO 2 (Poland) (1080p) 
 http://185.227.34.179:8080/hbo-2-hd/index.m3u8
+
 #EXTINF:-1 tvg-id="HBO.cz@SD" tvg-name="HBO Czech Republic" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226" group-title="Movie (fast)",HBO(Czech Republic) 
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 
 #EXTINF:-1 tvg-id="HBO2.cz@SD" tvg-name="HBO 2 Czech Republic" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/HBO_2_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122226" group-title="Movie (fast)",HBO 2 (Czech Republic) 
 http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+
 #EXTINF:-1 tvg-id="HBO3.cz@SD" tvg-name="HBO 3 (Czech Republic)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/6f/HBO_3_%28Metallic%29.png/revision/latest/scale-to-width-down/1000?cb=20190715122202" group-title="Movie (fast)",HBO 3 (Czech Republic) 
 http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
-
 
 #EXTINF:-1 tvg-id="Cinemax2.cz@Czechia" tvg-name="Cinemax 2 " tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png" group-title="Movie (fast)",Cinemax 2 
 http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
