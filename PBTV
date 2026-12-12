@@ -863,7 +863,10 @@ https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8   https://drk6xq0
 http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygrP33B93K_XX0zOcw-867mI/ts   https://live.msnetworks.net/ten-sports/master.m3u8  https://live.incableinternet.com/ten-sports/master.m3u8
 
 
-
+#EXTINF:-1, tvg-logo="https://emiratescricket.com/storage/uploads/news/1671272759.png", INTERNATIONAL T20 LEAGUE LIVE
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
+http://cdn.pishow.tv/live/1569/master.m3u8
+http://107.167.16.138/zeezesthd/tracks-v1a1/mono.ts.m3u8?token=test
 
 
 
