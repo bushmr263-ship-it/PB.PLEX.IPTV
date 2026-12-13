@@ -3,6 +3,7 @@
 # CATEGORY: BANGLA
 #------------------------------------------------------------------------------
 
+
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/6/6e/T_Sports_HD_logo_2021.png" group-title="Bangla",T Sports
 https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8     https://tvsen5.aynaott.com/Tndtrtnudrnurtmu/index.m3u8  http://103.209.196.22:84/feed1001/index.m3u8   https://tvsen5.aynaott.com/kP9vX2mZ7qL5wN3t/index.m3u8   
 
@@ -114,6 +115,10 @@ https://tvsen6.aynaott.com/XMpHxfjhxdhxjh/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="Bangla",Matri bhumi TV
 https://live.playmax.live/matribhumi/tracks-v1a1/mono.m3u8
 
+
+#EXTINF:-1 tvg-logo="" tvg-name="ALL TIME MOVIES" group-title="FreeTV",DOYEL TV
+https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g06jByt1/entertv.jpg" group-title="Bangla",EnterTV
 https://live1.entertv.com.bd/entertv/index.fmp4.m3u8
 
@@ -190,6 +195,10 @@ http://27.124.71.27/Sony_Aath/index.m3u8   http://live.balajibroadband.com:3500/
 
 #EXTINF:-1 tvg-logo="http://data.jaagobd.com/media/channel_logos/rb.png" group-title="Indian Bangla", Ruposhi Bangla
 https://app.uckingcrazy1.workers.dev/api/play/Ruposhi%20Bangla.m3u8
+
+#EXTINF:-1 tvg-logo="https://bhoomtv.me/wp-content/uploads/2026/04/ChatGPT-Image-Apr-21-2026-09_01_07-AM-1-200x300.png" tvg-name="" group-title="All-In-One~ENT🧩", RANA CABLE TV
+https://ranacable.duckdns.org/RanaCableTV/tracks-v1a1/mono.m3u8
+
 
 #------------------------------------------------------------------------------
 # CATEGORY: HINDI
@@ -870,12 +879,7 @@ http://107.167.16.138/zeezesthd/tracks-v1a1/mono.ts.m3u8?token=test
 
 
 #EXTINF:-1 tvg-chno="404" tvg-logo="https://epg.pw/media/images/epg/2025/05/09/20250509042549016858_59.png", Cricbuzz 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=88108f87e67cd151f9519101fc80c467:7f2ef277964796a9fb76afe361e2344c
-https://cbuzz1.starzplayarabia.com/out/v1/f017da8419e0495784291700c11700a5/index.mpd
-
+https://cbuzz1.starzplayarabia.com/out/v1/f017da8419e0495784291700c11700a5/index.mpd|drmScheme=clearkey&drmLicense=88108f87e67cd151f9519101fc80c467:7f2ef277964796a9fb76afe361e2344c
 
 
 
