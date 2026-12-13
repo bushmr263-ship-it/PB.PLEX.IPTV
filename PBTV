@@ -875,7 +875,7 @@ http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygrP33B93K_XX0zOcw-867mI/ts   https:/
 #EXTINF:-1, tvg-logo="https://emiratescricket.com/storage/uploads/news/1671272759.png", INTERNATIONAL T20 LEAGUE LIVE
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/1569/master.m3u8
-http://107.167.16.138/zeezesthd/tracks-v1a1/mono.ts.m3u8?token=test
+
 
 
 #EXTINF:-1 tvg-chno="404" tvg-logo="https://epg.pw/media/images/epg/2025/05/09/20250509042549016858_59.png", Cricbuzz 1
