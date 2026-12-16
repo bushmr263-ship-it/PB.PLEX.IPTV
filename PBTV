@@ -217,13 +217,16 @@ https://drk6xq0vhn.gpcdn.net/hls/set_max_hd_x9yw3tq7lm1rv5k.m3u8
 https://techandeat.online/sliv/stream.m3u8?id=1000009247   
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hP59QSrm/20240825_075205.png" group-title="Hindi",Sony Max 1
-https://app.uckingcrazy1.workers.dev/api/play/Sony%20Max%202.m3u8
+http://live.balajibroadband.com:3500/live/3418.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/hP59QSrm/20240825_075205.png" group-title="Hindi",Sony Max 2
 https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8    http://live.balajibroadband.com:3500/live/483.m3u8     
 
-#EXTINF:-1 tvg-id="01" tvg-name="KALLYAN TV " tvg-logo="https://raw.githubusercontent.com/Mrbotrx/Mrbotrx/refs/heads/main/IPTV_LINKS_LOGO.jpg" group-title="KALLYAN TV",KALLYAN TV 
-http://103.175.73.12:8080/live/407/407_0.m3u8
+#EXTINF:-1 tvg-name="Star Gold HD" tvg-logo="https://i.postimg.cc/PqN0KF2M/20251202-090224.png" group-title="Indian Hindi",Star Gold HD
+http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
+
+#EXTINF:-1 tvg-name="Star Gold Select" tvg-logo="https://i.postimg.cc/4xdM5tT7/20260402-210758.png" group-title="Indian Hindi",Star Gold Select
+http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/y88mJsQC/20240823_020415.png" group-title="HINDI ",Sun hindi
 http://103.175.73.12:8080/live/3004/3004_0.m3u8
@@ -463,10 +466,10 @@ https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd?drmScheme=clearkey&
 https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd?drmScheme=clearkey&drmLicense=40f019b86241d23ef075633fd7f1e927%3A058dec845bd340178a388edd104a015e 
 
 #EXTINF:-1 tvg-id="1104" tvg-name="Star Movies HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies HD
-http://live.balajibroadband.com:3500/live/1104.m3u8   http://bigdonkeyfanz.com:8080/live/MAGGCG2TS7X/BYE88C8Z/33618.m3u8
+http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox  http://live.balajibroadband.com:3500/live/1104.m3u8   
 
 #EXTINF:-1 tvg-id="1110" tvg-name="Star Movies Select HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_Select_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies Select HD
-http://live.balajibroadband.com:3500/live/1110.m3u8
+http://103.114.11.37:8081/Star-movies-select/index.m3u8?token=sbox  http://live.balajibroadband.com:3500/live/1110.m3u8
 
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Movie (fast)",HBO 2 Latin America HD (1080p) 
 http://45.171.64.30:6060/play/a00i/index.m3u8
