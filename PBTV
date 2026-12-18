@@ -256,8 +256,8 @@ https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Colors Kannada Cinema" tvg-logo="http://live.balajibroadband.com/jtvimage/ColorsKannadaCinema.png" group-title="Kannada Movies",Colors Kannada Cinema
 http://live.balajibroadband.com:3500/live/1632.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/VN1c9Ztw/20240823_022636.png" group-title="Hindi",Zee Cinema
-https://livetv.shamon-cable.net/proxy/proxy.php?id=664eb57ca5bc5e45f488d67701c652206d62
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/VN1c9Ztw/20240823_022636.png" group-title="Hindi",zeehor
+https://zee5.cdn.runn.tv/zfast/stream/zeehor/playlist.m3u8
 
 #EXTINF:-1 xui-id="495" tvg-id="STARGLD" tvg-name="STAR GOLD HD" tvg-logo="https://i.postimg.cc/P5gDwgcv/Star-Gold.jpg" group-title="IND | Movies",STAR GOLD HD
 http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
