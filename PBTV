@@ -264,7 +264,7 @@ http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
 
 
 #EXTINF:-1 xui-id="633" tvg-id="StarGold2HD.in" tvg-name="STAR GOLD 2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="IND | Movies",STAR GOLD select
-http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
+http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox   http://103.213.31.80:80/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny8xOS8yMDI2IDc6MDI6MDIgUE0maGFzaF92YWx1ZT1FOWl1U0czemRXbjg1eGZsZHJMM09BPT0mdmFsaWRtaW51dGVzPTYwJmlkPWV5SjBlWEFpT2lKS1YxUWlMQ0poYkdjaU9pSlNVekkxTmlKOS5leUpsZUhBaU9qRTNPRFEyTlRnME5qQXNJbk4xWW5OamNtbGlaWEpmYVdRaU9pSXlNREExTkRZeElpd2ljM1JpSWpvaU1EQXlNalpFT1RnMU56VXlJbjAuVHdCQ0dvOHpBRGNoWlg2aVN2MHVUTUZYSXNCME1lYmtNRVpGRmdLcHBGdw==
 
 
 
