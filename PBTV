@@ -878,11 +878,14 @@ http://dvltv.cc:80/play/AgwMA51eOMUB_GTNP8nygrP33B93K_XX0zOcw-867mI/ts   https:/
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0 (Linux; U; Android 10; SM-G975F Build/QP1A.190711.020)
 http://cdn.pishow.tv/live/1569/master.m3u8
 
-
 #EXTINF:-1 tvg-chno="404" tvg-logo="https://epg.pw/media/images/epg/2025/05/09/20250509042549016858_59.png", Cricbuzz 1
 https://cbuzz1.starzplayarabia.com/out/v1/f017da8419e0495784291700c11700a5/index.mpd|drmScheme=clearkey&drmLicense=88108f87e67cd151f9519101fc80c467:7f2ef277964796a9fb76afe361e2344c
 
+#EXTINF:-1 tvg-id="9624886" tvg-name="Unite8 Sports 1 HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/396cbd0f0e8d492db65b304859af478d/version/0" group-title="Sports",Unite8 Sports 1 HD
+http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
 
+#EXTINF:-1 tvg-id="9624884" tvg-name="Unite8 Sports 2 HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/03fc75c46d9a4b8daff3ef58d77c5bc7/version/0" group-title="Sports",Unite8 Sports 2 HD
+http://103.205.132.29:8081/Unite8-sports-2/index.m3u8
 
 
 
