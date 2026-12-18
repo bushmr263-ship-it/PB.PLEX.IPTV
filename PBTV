@@ -402,18 +402,15 @@ https://drk6xq0vhn.gpcdn.net/hls/hum_sitaray.m3u8
 # CATEGORY: ENGLISH (MOVIES & ENTERTAINMENT)
 #------------------------------------------------------------------------------
 
-#EXTINF:-1 group-title="English",SONYONE HITS COMDIE
-https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
 
-#EXTINF:-1 group-title="English",Movies Thriller
-https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
+
+#EXTINF:-1 group-title="English",bein_movies_hd_2
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_movies_hd_2/index.m3u8
 
 #EXTINF:-1 group-title="English",AMC Thriller
 https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
 
 
-#EXTINF:-1 tvg-name="SET hindi" group-title="English",SONY ACTION MOVIES
-https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSw1zW8RLLNCQm6UHcIIJZlscOB5vhs7BF2I7SfTthYGv3LtHeRSut2-Ag&s=10" group-title="English",Action Hollywood
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
@@ -863,7 +860,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/doyw7j0gba/out/v1/48aab73e44be4710816184b55b3b6962/cenc.mpd|drmScheme=clearkey&drmLicense=8ba0967cefe433f067505edb6319126d:97cbbfb28eb068cd206f806ae590a044
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CKpVWbmd/WILLOW-SPORTS.png" group-title="Sports",Willow Cricbuzz 2
-https://tvsen3.aynaott.com/Sports1/mono.m3u8   http://s1z.live:8080/live/Bptv28383/P1JVIwf4JK/3918.m3u8
+https://tvsen3.aynaott.com/Sports1/mono.m3u8   
 
 
 #EXTINF:-1 tvg-id="SkySportsCricket" tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/9-by-xfireflix.png" group-title="Sports",SKY SPORTS CRICKET
