@@ -862,7 +862,7 @@ http://live.balajibroadband.com:3500/live/155.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/20-by-xfireflix.png" group-title="Sports",PTV Sports
-http://103.16.24.4:8083/4.m3u8  https://live.msnetworks.net/ptv-sports/master.m3u8    
+http://103.16.24.4:8083/4.m3u8 https://live.msnetworks.net/ptv-sports/master.m3u8    
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W1z5BGPZ/20240823_024712.png" group-title="Sports",A Sports HD
 https://live.msnetworks.net/a-sports/master.m3u8 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
