@@ -225,10 +225,21 @@ http://live.balajibroadband.com:3500/live/3418.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8    http://live.balajibroadband.com:3500/live/483.m3u8     
 
 #EXTINF:-1 tvg-name="Star Gold HD" tvg-logo="https://i.postimg.cc/PqN0KF2M/20251202-090224.png" group-title="Indian Hindi",Star Gold HD
-http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
+http://103.205.132.29:8081/StarGold/index.m3u8?token=scn
+
+#EXTINF:-1 tvg-id="star_gold_2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="Xtream BDIX",STAR GOLD 2
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_gold_2&sm=.m3u8
 
 #EXTINF:-1 tvg-name="Star Gold Select" tvg-logo="https://i.postimg.cc/4xdM5tT7/20260402-210758.png" group-title="Indian Hindi",Star Gold Select
-http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox
+http://103.205.132.29:8081/StarGoldSelect/index.m3u8?token=scn
+
+
+#EXTINF:-1 tvg-id="star_gold_romance" tvg-logo="https://i.postimg.cc/0yTSwT36/Star-Gold-Romance.png" group-title="Xtream BDIX",STAR GOLD ROMANCE
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_gold_romance&sm=.m3u8
+
+#EXTINF:-1 tvg-id="star_gold_thrills" tvg-logo="https://i.postimg.cc/MpCBQC4j/STAR-GOLD-THRILLS.png" group-title="Xtream BDIX",STAR GOLD THRILLS
+http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_gold_thrills&sm=.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/y88mJsQC/20240823_020415.png" group-title="HINDI ",Sun hindi
 http://103.175.73.12:8080/live/3004/3004_0.m3u8
