@@ -749,9 +749,6 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8#skym3u.dev
 #EXTINF:-1 group-title="Sports" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg",M Spotrs
 https://cdn.rabta.stream/M-Sports/index.m3u8
 
-#EXTINF:-1 group-title="Sports" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg",Go 3 Sports 1
-http://stream.mcquack.net/416/index.m3u8
-
 #EXTINF:-1 group-title="Sports" tvg-logo="https://imglink.cc/cdn/RY7jBwPKAr.jpg",D Sports
 https://s2.bufaloweb.com/bufalo9/tracks-v4a1/mono.ts.m3u8
 
@@ -806,24 +803,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1
 #EXTINF:-1 group-title="Sports",Abudhabi Sports
 https://admn-live-cdn-lb.starzplayarabia.com/out/v1/admn_tv/abudhabi_sports_1/abudhabi_sports_1_dash_enc/index.mpd|drmScheme=clearkey&drmLicense=e78769d87a41e15036a4fb8bfdf1371e:37be0375dc9fe544c3c6de6a105f7c0a
 
-
-#EXTINF:-1 group-title="Sports",Sporting TV
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31953/index.m3u8
-
-#EXTINF:-1 group-title="Sports",DAZN 1
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31954/index.m3u8
-
-#EXTINF:-1 group-title="Sports",DAZN 2
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31955/index.m3u8
-
-#EXTINF:-1 group-title="Sports",DAZN 3
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31956/index.m3u8
-
-#EXTINF:-1 group-title="Sports",DAZN 4
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31957/index.m3u8
-
-#EXTINF:-1 group-title="Sports",W-Sport
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31959/index.m3u8
 
 #EXTINF:-1 group-title="Sports",Premier sports 1
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd|drmScheme=clearkey&drmLicense=1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f
@@ -913,5 +892,6 @@ http://103.205.132.29:8081/Unite8-sports-1/index.m3u8
 #EXTINF:-1 tvg-id="9624884" tvg-name="Unite8 Sports 2 HD" tvg-logo="https://imagesv2.dsp1.ott.kaltura.com/Service.svc/GetImage/p/5093/entry_id/03fc75c46d9a4b8daff3ef58d77c5bc7/version/0" group-title="Sports",Unite8 Sports 2 HD
 http://103.205.132.29:8081/Unite8-sports-2/index.m3u8
 
-
+#EXTINF:-1 tvg-id="Fox.501.uk" tvg-name="Fox Sports 501" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fox-sports.png" tvg-chno="496" channel-id="Fox.501.uk" tvg-country="GB" tvg-language="eng" group-title="Sports",Fox Sports 501
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/4748.ts
 
