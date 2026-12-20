@@ -171,7 +171,7 @@ http://103.175.73.12:8080/live/3006/3006_0.m3u8   http://live.balajibroadband.co
 http://103.175.73.12:8080/live/660/660_0.m3u8 https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3w6F5VZ5/20240822-231514.png" group-title="Indian Bangla",Colors Bangla HD
-http://live.balajibroadband.com:3500/live/1369.m3u8  https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8 
+http://103.205.132.29:8081/Colors-bangla/index.m3u8?token=scn http://live.balajibroadband.com:3500/live/1369.m3u8  https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8 
  
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/DfJPtVHT/Color-Bangla-Cinema.jpg" group-title="Indian Bangla",Colors Bangla Cinema
 http://live.balajibroadband.com:3500/live/1657.m3u8  
@@ -832,13 +832,16 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/26.m3u8
 http://103.175.73.12:8080/live/151/151_0.m3u8
 
 #EXTINF:-1 tvg-name="Star Sports 1" tvg-logo="https://i.postimg.cc/N0sYHFDj/20251002-230032.png" group-title="Sports",Star Sports 1
-http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox
+http://103.205.132.29:8081/Star-sports-1/index.m3u8?token=scn
+
 #EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://i.postimg.cc/yNvbVTHy/20250702-032050.png" group-title="Sports",Star Sports 2
-https://tvsen7.aynaott.com/ssport2hd/index.m3u8
+http://103.205.132.29:8081/Star-sports-3/index.m3u8?token=scn
+
 #EXTINF:-1 tvg-name="Star Sports SL 1" tvg-logo="https://i.postimg.cc/50ykjF9d/20250702-032238.png" group-title="Sports",Star Sports SL 1
-http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox
+http://103.205.132.29:8081/Star-select-1/index.m3u8?token=scn
+
 #EXTINF:-1 tvg-name="Star Sports SL 2" tvg-logo="https://i.postimg.cc/DzvFX06y/20251002-225947.png" group-title="Sports",Star Sports SL 2
-http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox
+http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox   http://103.205.132.29:8081/Star-select-2/index.m3u8?token=scn
 
 #EXTINF:-1 tvg-name="Sony Ten 1" tvg-logo="https://i.postimg.cc/cH2Cc7zX/20250529-122631.png" group-title="Sports",Sony Ten 1
 http://live.balajibroadband.com:3500/live/162.m3u8
@@ -863,7 +866,7 @@ http://103.16.24.4:8083/4.m3u8  https://live.msnetworks.net/ptv-sports/master.m3
 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/fmz6L0mlFDCRRudZ01RUk_DOLF6ITxEyRYysb2DRDp-mhle4cnsyi5QGF00tSNjPR_B2" group-title="Sports",Willow Sports TV
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
+http://103.205.132.29:8081/Willow/index.m3u8?token=scn  https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
 
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/HntSg3xw/20240823_024624.png" group-title="Sports",Willow Cricbuzz
