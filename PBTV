@@ -851,6 +851,9 @@ http://live.balajibroadband.com:3500/live/1774.m3u8
 http://live.balajibroadband.com:3500/live/155.m3u8
 
 
+#EXTINF:-1 tvg-id="GO3 Sport 1 (LT).lv" tvg-logo="https://i.ibb.co.com/fQSmk0y/go3sport1.png" group-title="FOOTBALL", GO3 Sport 1 🇱🇻
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/VCQ4ADX96VH4G8PY7URBWRQU/18000/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://abusaeeidx.github.io/Tv-Channel-Logo/CricHD/runded/20-by-xfireflix.png" group-title="Sports",PTV Sports
 http://103.16.24.4:8083/4.m3u8 https://live.incableinternet.com/ptv-sports/720p.m3u8  https://live.msnetworks.net/ptv-sports/master.m3u8    
 
