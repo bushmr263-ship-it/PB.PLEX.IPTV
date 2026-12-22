@@ -234,7 +234,7 @@ http://live.balajibroadband.com:3500/live/3418.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8    http://live.balajibroadband.com:3500/live/483.m3u8     
 
 #EXTINF:-1 tvg-name="Star Gold HD" tvg-logo="https://i.postimg.cc/PqN0KF2M/20251202-090224.png" group-title="Indian Hindi",Star Gold HD
-http://103.205.132.29:8081/StarGold/index.m3u8?token=scn
+https://sadid.ziboplay.info/server/STAR.GOLD.HD.m3u8  http://103.205.132.29:8081/StarGold/index.m3u8?token=scn
 
 #EXTINF:-1 tvg-id="star_gold_2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="Xtream BDIX",STAR GOLD 2
 http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_gold_2&sm=.m3u8
@@ -485,10 +485,10 @@ https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd?drmScheme=clearkey&
 https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd?drmScheme=clearkey&drmLicense=40f019b86241d23ef075633fd7f1e927%3A058dec845bd340178a388edd104a015e 
 
 #EXTINF:-1 tvg-id="1104" tvg-name="Star Movies HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies HD
-http://103.114.11.37:8081/Star-Movies/index.m3u8?token=sbox  http://live.balajibroadband.com:3500/live/1104.m3u8   
+https://sadid.ziboplay.info/server/STAR.MOVIES.HD.m3u8  http://live.balajibroadband.com:3500/live/1104.m3u8   
 
 #EXTINF:-1 tvg-id="1110" tvg-name="Star Movies Select HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_Select_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies Select HD
-http://103.205.132.29:8081/Star-movies-select/index.m3u8?token=scn  http://live.balajibroadband.com:3500/live/1110.m3u8
+https://sadid.ziboplay.info/server/STAR.MOVIES.SEL.HD.m3u8  http://103.205.132.29:8081/Star-movies-select/index.m3u8?token=scn  http://live.balajibroadband.com:3500/live/1110.m3u8
 
 #EXTINF:-1 tvg-id="HBO2LatinAmerica.us@HD" tvg-name="HBO 2 Latin America HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/960px-HBO2_logo.svg.png" group-title="Movie (fast)",HBO 2 Latin America HD (1080p) 
 http://45.171.64.30:6060/play/a00i/index.m3u8
@@ -833,9 +833,12 @@ http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/26.m3u8
 http://103.175.73.12:8080/live/151/151_0.m3u8
 
 #EXTINF:-1 tvg-name="Star Sports 1" tvg-logo="https://i.postimg.cc/N0sYHFDj/20251002-230032.png" group-title="Sports",Star Sports 1
-http://103.205.132.29:8081/Star-sports-1/index.m3u8?token=scn
+https://sadid.ziboplay.info/server/STAR.SPORTS1.HD.m3u8  http://103.205.132.29:8081/Star-sports-1/index.m3u8?token=scn
 
 #EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://i.postimg.cc/yNvbVTHy/20250702-032050.png" group-title="Sports",Star Sports 2
+https://sadid.ziboplay.info/server/STAR.SPORTS2.HD.m3u8
+
+#EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://i.postimg.cc/yNvbVTHy/20250702-032050.png" group-title="Sports",Star Sports 3
 http://103.205.132.29:8081/Star-sports-3/index.m3u8?token=scn
 
 #EXTINF:-1 tvg-name="Star Sports SL 1" tvg-logo="https://i.postimg.cc/50ykjF9d/20250702-032238.png" group-title="Sports",Star Sports SL 1
@@ -867,7 +870,7 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/VCQ4ADX96VH4G8PY7URBWRQU
 http://103.16.24.4:8083/4.m3u8 https://live.incableinternet.com/ptv-sports/720p.m3u8  https://live.msnetworks.net/ptv-sports/master.m3u8    
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/W1z5BGPZ/20240823_024712.png" group-title="Sports",A Sports HD
-https://live.msnetworks.net/a-sports/master.m3u8 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
+https://sadid.ziboplay.info/server/A.SPORTS.HD.m3u8  https://live.msnetworks.net/a-sports/master.m3u8 https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8
 
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/fmz6L0mlFDCRRudZ01RUk_DOLF6ITxEyRYysb2DRDp-mhle4cnsyi5QGF00tSNjPR_B2" group-title="Sports",Willow Sports TV
 http://103.205.132.29:8081/Willow/index.m3u8?token=scn  https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd?|drmScheme=clearkey&drmLicense=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
