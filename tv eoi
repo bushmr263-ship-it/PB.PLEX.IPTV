@@ -1,0 +1,58 @@
+{
+  "status": true,
+  "apiVersion": "1.2",
+  "lastUpdated": "2026-09-06T00:00:00Z",
+
+
+  "mobile": {
+    "enabled": true,
+    "versionCode": 1,
+    "versionName": "1.3",
+    "apkUrl": "https://hridoytv-update.pages.dev/Mobile%2BPC%20App/HridoyTV%20v1.3.apk",
+    "forceUpdate": true,
+    "title": "Update Available ✅",
+   "message": "🚀 A new version of HridoyTV (v1.3) is available! ✨ Introducing Favorites, 📺 true fullscreen experience, 🖼️ movable watermark, 🔄 easy channel switching in fullscreen, 🔙 improved back button, 🛠️ major bug fixes, ⚡ performance & stability improvements for Mobile and PC. ⬇️ Update now!",
+    "releaseDate": "2026-07-29",
+    "fileSize": "100KB+",
+    "minAndroid": "10",
+    "changelog": [
+  "Added Favorites system for quick access to your favorite channels.",
+  "Added true fullscreen experience.",
+  "Added movable watermark in fullscreen mode.",
+  "Added easy channel switching in fullscreen mode.",
+  "Improved back button behavior.",
+  "Improved mobile and PC compatibility.",
+  "Fixed various bugs and UI issues.",
+  "Enhanced streaming performance and stability.",
+  "Improved overall app reliability."
+]
+  },
+
+
+  "tv": {
+    "enabled": true,
+    "versionCode": 1,
+    "versionName": "1.2",
+    "apkUrl": "https://hridoytv-update.pages.dev/TV%20only/HridoyTV%20Live%201.2.apk",
+    "forceUpdate": true,
+    "title": "Update Available ✅",
+   "message": "🚀 HridoyTV Live v1.2 is now available! ⭐ Favorites, 📺 1-Click Channel Change, ⚡ Faster Loading, 🎮 Improved Remote Control, 🏠 Google TV Home Screen Support, 🐛 Major Bug Fixes & 🚀 smoother performance. ⬇️ Update now!",
+    "releaseDate": "2026-09-06",
+    "fileSize": "108KB",
+    "minAndroid": "10",
+  "changelog": [
+  "Added Favorites system.",
+  "Added 1-Click Channel Change with Up/Down buttons.",
+  "Added Video Quality Control.",
+  "Added Mute/Unmute on-screen indicator.",
+  "Added improved Remote Shortcuts.",
+  "Added Google TV Home Screen support — no launcher required.",
+  "Improved channel loading speed and playback performance.",
+  "Added Left-Side Channel Panel for easier channel access.",
+  "Reduced hang, lag, and channel switching delay.",
+  "Fixed video loop issues.",
+  "Fixed various bugs and UI issues.",
+  "Improved overall app stability and performance."
+    ]
+  }
+}
