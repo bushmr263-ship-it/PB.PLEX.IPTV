@@ -476,7 +476,7 @@ https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd?drmScheme=clearkey&
 https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd?drmScheme=clearkey&drmLicense=40f019b86241d23ef075633fd7f1e927%3A058dec845bd340178a388edd104a015e 
 
 #EXTINF:-1 tvg-id="1104" tvg-name="Star Movies HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies HD
-https://sadid.ziboplay.info/server/STAR.MOVIES.HD.m3u8  http://live.balajibroadband.com:3500/live/1104.m3u8   
+https://s3.sm-monirul.top/@sm_iptv_bd/STAR.MOVIES.HD/index.m3u8  https://sadid.ziboplay.info/server/STAR.MOVIES.HD.m3u8  http://live.balajibroadband.com:3500/live/1104.m3u8   
 
 #EXTINF:-1 tvg-id="1110" tvg-name="Star Movies Select HD" tvg-logo="http://live.balajibroadband.com/jtvimage/Star_Movies_Select_HD.png" tvg-language="English" tvg-type="Movies" group-title="Movies", Star Movies Select HD
 https://sadid.ziboplay.info/server/STAR.MOVIES.SEL.HD.m3u8  http://103.205.132.29:8081/Star-movies-select/index.m3u8?token=scn  http://live.balajibroadband.com:3500/live/1110.m3u8
