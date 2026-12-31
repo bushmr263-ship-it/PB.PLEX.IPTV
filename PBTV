@@ -5,7 +5,7 @@
 
 
 #EXTINF:-1 tvg-logo="https://static.wikia.nocookie.net/etv-gspn-bangla/images/6/6e/T_Sports_HD_logo_2021.png" group-title="Bangla",T Sports
-https://stm1.flussonicbd.com/02_Tsports_HD/tracks-v1a1/index.m3u8   https://tvsen5.aynaott.com/TndtrtGfsdhGFSB/index.m3u8 
+https://stm1.flussonicbd.com/02_Tsports_HD/tracks-v1a1/index.m3u8   https://tvsen5.aynaott.com/TndtrtGfsRGB546hf/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://tstatic.akash-go.com/cms-ui/images/custom-content/1778082545894.png" group-title="Bangla",BTV National
 https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
@@ -226,7 +226,7 @@ https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m.m3u8    http://live.
 https://sadid.ziboplay.info/server/STAR.GOLD.HD.m3u8  http://103.205.132.29:8081/StarGold/index.m3u8?token=scn
 
 #EXTINF:-1 tvg-id="star_gold_2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="Xtream BDIX",STAR GOLD 2
-http://s1.sm-monirul.top/@sm_iptv_bd/exp.php?id=star_gold_2&sm=.m3u8
+http://107.167.16.138/stargold2/tracks-v1a1/mono.ts.m3u8?token=test
 
 #EXTINF:-1 tvg-name="Star Gold Select" tvg-logo="https://i.postimg.cc/4xdM5tT7/20260402-210758.png" group-title="Indian Hindi",Star Gold Select
 http://103.205.132.29:8081/StarGoldSelect/index.m3u8?token=scn
