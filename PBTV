@@ -180,7 +180,7 @@ http://live.balajibroadband.com:3500/live/1657.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rFcCkS5m/20240822_231714.png" group-title="Indian Bangla",Jalsha Movies
-https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/JALSHA_MOVIES_HD.m3u8  http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
+http://rgkkw.live:80/live/1Aoen7elp5/IgMJ60tmAa/425.ts  https://raw.githubusercontent.com/ireenfeni7-maker/IreenTV-HD/refs/heads/main/JALSHA_MOVIES_HD.m3u8  http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox
 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/rFcCkS5m/20240822_231714.png" group-title="Indian Bangla",Nan tv
 https://srkapp.ncare.live/flixhls/flixsrktv.stream/playlist.m3u8
@@ -876,6 +876,9 @@ http://cdn.pishow.tv/live/1569/master.m3u8
 
 #EXTINF:-1 tvg-chno="404" tvg-logo="https://epg.pw/media/images/epg/2025/05/09/20250509042549016858_59.png", Cricbuzz 1
 https://cbuzz1.starzplayarabia.com/out/v1/f017da8419e0495784291700c11700a5/index.mpd|drmScheme=clearkey&drmLicense=88108f87e67cd151f9519101fc80c467:7f2ef277964796a9fb76afe361e2344c
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/astro_cricbuzz.svg" group-title="Sports",Astro Cricbuzz
+http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/2494.ts
 
 
 #EXTINF:-1 tvg-id="Fox.501.uk" tvg-name="Fox Sports 501" tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/SM-IPTV/main/images/fox-sports.png" tvg-chno="496" channel-id="Fox.501.uk" tvg-country="GB" tvg-language="eng" group-title="Sports",Fox Sports 501
