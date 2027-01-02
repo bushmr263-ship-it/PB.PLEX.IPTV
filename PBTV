@@ -85,6 +85,9 @@ https://tvsen6.aynaott.com/rELXJLYUFGULIKkgytni/index.m3u8 https://nkafmbewiff.g
 #EXTINF:-1 tvg-logo="https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/JiK-_poBEef-9-uVZv6L/posters/757a328e-70d6-45de-b093-0a843c69ade7.png" group-title="Bangla",Bangla+ HD TV
 https://drk6xq0vhn.gpcdn.net/hls/bangla_tv_hd.m3u8 https://tvsen6.aynaott.com/serrhsrhnhnmm5LsyD4t/index.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="Bangla",Duronto TV
+https://drk6xq0vhn.gpcdn.net/hls/duronto_tv_720/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://imglink.cc/cdn/2ODX-FAGY4.png" group-title="Bangla",Deepto TV
 https://nkafmbewiff.gpcdn.net/tile_6/master.m3u8 https://tvsen5.aynaott.com/tK2BNdfsdtryndtASF/index.m3u8
 
