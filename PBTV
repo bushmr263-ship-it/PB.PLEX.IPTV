@@ -271,11 +271,11 @@ http://live.balajibroadband.com:3500/live/1632.m3u8
 https://zee5.cdn.runn.tv/zfast/stream/zeehor/playlist.m3u8
 
 #EXTINF:-1 xui-id="495" tvg-id="STARGLD" tvg-name="STAR GOLD HD" tvg-logo="https://i.postimg.cc/P5gDwgcv/Star-Gold.jpg" group-title="IND | Movies",STAR GOLD HD
-http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
+http://202.70.146.135:8000/play/a068/index.m3u8 http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox
 
 
 #EXTINF:-1 xui-id="633" tvg-id="StarGold2HD.in" tvg-name="STAR GOLD 2" tvg-logo="https://i.postimg.cc/BnrFKryj/Star-Gold-2.jpg" group-title="IND | Movies",STAR GOLD select
-http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox   http://103.213.31.80:80/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny8xOS8yMDI2IDc6MDI6MDIgUE0maGFzaF92YWx1ZT1FOWl1U0czemRXbjg1eGZsZHJMM09BPT0mdmFsaWRtaW51dGVzPTYwJmlkPWV5SjBlWEFpT2lKS1YxUWlMQ0poYkdjaU9pSlNVekkxTmlKOS5leUpsZUhBaU9qRTNPRFEyTlRnME5qQXNJbk4xWW5OamNtbGlaWEpmYVdRaU9pSXlNREExTkRZeElpd2ljM1JpSWpvaU1EQXlNalpFT1RnMU56VXlJbjAuVHdCQ0dvOHpBRGNoWlg2aVN2MHVUTUZYSXNCME1lYmtNRVpGRmdLcHBGdw==
+http://107.167.16.138/stargold2/index.m3u8?token=test  http://202.70.146.135:8000/play/a02d/index.m3u8   http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox   http://103.213.31.80:80/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9Ny8xOS8yMDI2IDc6MDI6MDIgUE0maGFzaF92YWx1ZT1FOWl1U0czemRXbjg1eGZsZHJMM09BPT0mdmFsaWRtaW51dGVzPTYwJmlkPWV5SjBlWEFpT2lKS1YxUWlMQ0poYkdjaU9pSlNVekkxTmlKOS5leUpsZUhBaU9qRTNPRFEyTlRnME5qQXNJbk4xWW5OamNtbGlaWEpmYVdRaU9pSXlNREExTkRZeElpd2ljM1JpSWpvaU1EQXlNalpFT1RnMU56VXlJbjAuVHdCQ0dvOHpBRGNoWlg2aVN2MHVUTUZYSXNCME1lYmtNRVpGRmdLcHBGdw==
 
 
 
